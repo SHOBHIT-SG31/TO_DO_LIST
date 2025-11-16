@@ -45,7 +45,7 @@ def main():
     tasks = load_tasks(filename)
 
     while True:
-        print("\n📋 To-Do List Menu:")
+        print("\n To-Do List Menu:")
         print("1. View Tasks")
         print("2. Add Task")
         print("3. Remove Task")
